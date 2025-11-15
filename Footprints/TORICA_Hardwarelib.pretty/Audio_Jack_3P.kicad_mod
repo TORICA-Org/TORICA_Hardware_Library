@@ -188,4 +188,15 @@
 		(uuid "324b74d2-0252-444b-a5fa-289e3bb891bf")
 	)
 	(embedded_fonts no)
+	(model "C:/Users/Corei7-11800H/COMMONLY_USED/git/0_TORICA_Org/TORICA_Hardware_Library/3Dmodel/3.5mmステレオミニジャック.step"
+		(offset
+			(xyz 0 -16 2.42)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
 )

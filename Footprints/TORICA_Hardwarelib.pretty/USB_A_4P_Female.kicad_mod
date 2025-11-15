@@ -175,4 +175,26 @@
 		(uuid "70172080-73fc-41d4-b019-67a0ca48aac2")
 	)
 	(embedded_fonts no)
+	(model "C:/Users/Corei7-11800H/git/0_TORICA_Org/TORICA_Hardware_Library/3Dmodel/femaleThruHoleUSB.stp"
+		(offset
+			(xyz 0 -19 4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+	(model "C:/Users/Corei7-11800H/COMMONLY_USED/git/0_TORICA_Org/TORICA_Hardware_Library/3Dmodel/femaleThruHoleUSB.stp"
+		(offset
+			(xyz 0 -19 3.9)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
 )
